@@ -1,8 +1,8 @@
 open common/config/main-local.php file and add mailer component.
 
 `
-            'mailer' => [
-                'class' => 'yii\swiftmailer\Mailer',
+'mailer' => [
+'class' => 'yii\swiftmailer\Mailer',
                 'viewPath' => '@common/mail',
                 'useFileTransport'=> false,
                 'transport' => [
