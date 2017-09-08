@@ -7,7 +7,7 @@
 Note that you may be prompted to enter your GitHub username and password during the installation process. This is normal. Just enter them and continue.
 
 ### download from an Archive File.
-1) download the archive file(V 2.3.5) (https://goo.gl/YoeFz3).
+1) download the archive file(V 2.3.5) (https://goo.gl/jMhMuw).
 2) unpack the downloaded file to a Web-accessible folder.
 
 ## folder permissions
