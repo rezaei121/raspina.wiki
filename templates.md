@@ -1,1 +1,2 @@
-# templates
+download templates from https://github.com/rezaei121/raspina-templates and then extract it to /frontend/views/templates directory.
+run http://domain/dashboard/setting/default/update and choose template.
