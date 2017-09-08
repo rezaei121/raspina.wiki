@@ -10,7 +10,7 @@ Note that you may be prompted to enter your GitHub username and password during 
 1) download the archive file(V 2.3.5) (https://goo.gl/jMhMuw).
 2) unpack the downloaded file to a Web-accessible folder.
 
-## folder permissions
+## B) folder permissions
 set the write permissions 0777 on folders(apply to all files and subdirectories)
 * frontend/web/assets
 * frontend/runtime
@@ -19,5 +19,5 @@ set the write permissions 0777 on folders(apply to all files and subdirectories)
 * common/config
 * common/files
 
-## install
+## C) install
 run http://domain/dashboard/install
