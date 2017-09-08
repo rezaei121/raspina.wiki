@@ -1,4 +1,5 @@
 open common/config/main-local.php file and add mailer component.
+
 `
             'mailer' => [
                 'class' => 'yii\swiftmailer\Mailer',
