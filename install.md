@@ -8,6 +8,3 @@
 4. run http://your-domain.com/install
 5. see http://your-domain.com
 6. after install, delete "/controllers/InstallController.php
-
-## C) install
-run http://domain/dashboard/install
